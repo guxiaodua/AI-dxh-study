@@ -16,7 +16,7 @@ def get_info(name: str) -> str:
 # ========== 模型：通义兼容模式 ==========
 llm = ChatOpenAI(
     model="qwen4-max",
-    api_key="sk-ws-H.EHEPXHH.D9pg.MEUCIElaiBtGHrVvLuKCZTJ0_ObtfXoXCRbDcz3YHTKGoSKsAiEAuPnMZxptHxFlIwr2Ex9SABeohMXChzGSW1O5w03pTw4",
+    # api_key="sk-ws-H.EHEPXHH.D9pg.MEUCIElaiBtGHrVvLuKCZTJ0_ObtfXoXCRbDcz3YHTKGoSKsAiEAuPnMZxptHxFlIwr2Ex9SABeohMXChzGSW1O5w03pTw4",
     base_url="https://dashscope.aliyuncs.com/compatible-mode/v1"
 )
 

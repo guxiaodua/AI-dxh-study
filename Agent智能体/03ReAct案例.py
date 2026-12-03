@@ -1,5 +1,6 @@
 # ========== 导入 import ==========
-from langchain_community.chat_models.tongyi import ChatTongyi
+import os
+from langchain_openai import ChatOpenAI
 from langchain.tools import tool
 from langchain.agents import create_agent
 
@@ -15,8 +16,14 @@ def get_weight(name: str) -> str:
 
 
 # ========== 创建Agent ==========
+llm = ChatOpenAI(
+    model="qwen4-max",
+    api_key=os.getenv("DASHSCOPE_API_KEY"),
+    base_url="https://dashscope.aliyuncs.com/compatible-mode/v1" # 默认指向openai，这里修改为指向阿里云
+)
+
 agent = create_agent(
-    model=ChatTongyi(model="qwen-max"),
+    model=llm,
     tools=[get_height, get_weight],
     system_prompt=(
         "你是一个智能助手，使用 ReAct（Reason + Act）方式回答问题。"
