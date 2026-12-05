@@ -1,12 +1,12 @@
 import os
+from langchain_openai import ChatOpenAI
+from typing import Callable
 from langchain.tools import tool
-from langchain.agents import create_agent
 from langchain_community.chat_models.tongyi import ChatTongyi
-from langchain.agents.middleware import AgentMiddleware, AgentState
-from langgraph.runtime import Runtime
-from typing import Any
+from langchain.agents import create_agent, AgentState
+from langchain.agents.middleware import AgentMiddleware, ModelRequest, ModelResponse
 
-# ========== 1. 定义工具 get_weather ==========
+
 @tool(description="获取指定城市明天的天气，当用户询问天气时调用。")
 def get_weather(city: str) -> str:
     """
@@ -14,72 +14,46 @@ def get_weather(city: str) -> str:
     Args:
         city: 城市名称，例如：深圳、北京
     """
-    # 这里是模拟天气接口，你可以替换成真实天气API   
     return f"{city}明天：多云，气温24~30℃，微风。"
 
-'''
-1、agent执行前
-2、agent执行后
-3、model执行前
-4、model执行后
-5、工具执行中
-6、模型执行中
 
-节点式 (Node-style)（在特定的执行点运行）：
+class AgentLogMiddleware(AgentMiddleware):
+    def before_agent(self, state: AgentState, runtime):
+        print(f"[before_agent] agent启动，消息数量：{len(state['messages'])}")
 
-@before_agent - 代理启动前（每次调用一次）
-@before_model - 每次模型调用前
-@after_model - 每次模型响应后
-@after_agent - 代理完成时（每次调用最多一次）
-包装式 (Wrap-style)（拦截并控制执行）：
+    def after_agent(self, state: AgentState, runtime):
+        print(f"[after_agent] agent完成，消息数量：{len(state['messages'])}")
 
-@wrap_model_call - 每次模型调用周围
-@wrap_tool_call - 每次工具调用周围
-便利装饰器 (Convenience decorators)：
+    def before_model(self, state: AgentState, runtime):
+        print(f"[before_model] 模型调用前，消息数量：{len(state['messages'])}")
 
-@dynamic_prompt) - 生成动态系统提示词（相当于修改提示词的 @wrap_model_call)）
-'''
-# todo::老版本写法
-@before_agent
-def log_before_agent(state: AgentState, runtime: Runtime) -> None:
-    # agent执行前会调用这个函数并传入state,runtime两个对象
-    print(f"[befor_agent]agent启动，并附带{len(state['messages'])}条消息")
+    def after_model(self, state: AgentState, runtime):
+        print(f"[after_model] 模型调用后，消息数量：{len(state['messages'])}")
 
-@after_agent
-def log_after_agent(state: AgentState, runtime: Runtime) -> None:
-    # agent执行后会调用这个函数并传入state,runtime两个对象
-    print(f"[after_agent]agent完成，并附带{len(state['messages'])}条消息")
+    def wrap_model_call(self, request: ModelRequest, handler: Callable[[ModelRequest], ModelResponse]) -> ModelResponse:
+        print("[wrap_model_call] 模型调用啦")
+        return handler(request)
 
-@before_model
-def log_before_model(state: AgentState, runtime: Runtime) -> None:
-    print(f"[before_model]模型调用前，附带{len(state['messages'])}条消息")
-
-@after_model
-def log_after_model(state: AgentState, runtime: Runtime) -> None:
-    print(f"[after_model]模型调用后，附带{len(state['messages'])}条消息")
-
-@wrap_model_call
-def model_call_hook(request, handler):
-    print("模型调用啦")
-    return handler(request)
-
-@wrap_tool_call
-def tool_call_hook(request, handler):
-    print("工具调用啦")
-    print(f"工具调用参数：{request.tool_call['name']}")
-    print(f"工具调用参数：{request.tool_call['args']}")
-    return handler(request)
+    def wrap_tool_call(self, request, handler):
+        print("[wrap_tool_call] 工具调用啦")
+        print(f"工具名称：{request.tool_call['name']}")
+        print(f"工具参数：{request.tool_call['args']}")
+        return handler(request)
 
 
-# ========== 2. 创建智能体Agent ==========
-agent = create_agent(
-    model=ChatTongyi(model="qwen4-max"),    # 智能体的大脑LLM
-    tools=[get_weather],                   # 向智能体提供工具列表
-    system_prompt="你是一个聊天助手，可以回答用户问题。",
-    middleware=[log_before_agent, log_after_agent, log_before_model, log_after_model, model_call_hook, tool_call_hook]
+llm = ChatOpenAI(
+    model="qwen4-max",
+    api_key=os.getenv("DASHSCOPE_API_KEY"),
+    base_url="https://dashscope.aliyuncs.com/compatible-mode/v1" # 默认指向openai，这里修改为指向阿里云
 )
 
-# ========== 3. 调用agent ==========
+agent = create_agent(
+    model=llm,
+    tools=[get_weather],
+    system_prompt="你是一个聊天助手，可以回答用户问题。",
+    middleware=[AgentLogMiddleware()],
+)
+
 res = agent.invoke(
     {
         "messages": [
@@ -88,6 +62,5 @@ res = agent.invoke(
     }
 )
 
-# ========== 4. 遍历打印消息 ==========
 for msg in res["messages"]:
-    print(type(msg).__name__, msg.content)
+    print(f"{msg.type}: {msg.content}")
