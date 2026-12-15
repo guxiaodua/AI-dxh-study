@@ -100,6 +100,8 @@ def set_logger(
                 if backup_count is not None:
                     handler.backupCount = backup_count
 
+# 全局导出，供外部 import
+logger = get_logger("app")
 
 if __name__ == '__main__':
     logger = get_logger('test')

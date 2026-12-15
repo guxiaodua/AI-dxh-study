@@ -1,0 +1,1 @@
+2026-12-15 19:30:58 | ERROR    | prompt_loader.py:29 | [load_rag_prompts] 解析RAG提示词出错，[Errno 2] No such file or directory: 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\prompts/rag_summarize.txt'

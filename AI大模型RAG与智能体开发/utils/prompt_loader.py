@@ -1,114 +1,48 @@
-'''
-提示词加载工具
-支持从文件（.txt / .json / .yaml）加载提示词模板，支持变量替换
-'''
-import os
-import json
+from utils.config_handler import prompts_config
+from utils.path_tool import get_abs_path
+from utils.logger_handler import logger
 
 
-class PromptLoader:
-    '''提示词加载器'''
+def load_system_prompts():
+    try:
+        system_prompt_path = get_abs_path(prompts_config["main_prompt_path"])
+    except KeyError as e:
+        logger.error(f"[load_system_prompts] 在yaml配置项中没有main_prompt_path配置项")
+        raise e
 
-    def __init__(self, prompt_dir: str = None):
-        '''
-        初始化提示词加载器
-        Args:
-            prompt_dir: 提示词文件所在目录的绝对路径，默认为项目下的 prompts 目录
-        '''
-        if prompt_dir is None:
-            from utils.path_tool import PathTool
-            prompt_dir = PathTool.root('prompts')
-        self.prompt_dir = prompt_dir
+    try:
+        return open(system_prompt_path, "r", encoding="utf-8").read()
+    except Exception as e:
+        logger.error(f"[load_system_prompts] 解析系统提示词出错，{str(e)}")
+        raise e
 
-    # ==================== 公共方法 ====================
+def load_rag_prompts():
+    try:
+        rag_prompt_path = get_abs_path(prompts_config["rag_summarize_prompt_path"])
+    except KeyError as e:
+        logger.error(f"[load_rag_prompts] 在yaml配置项中没有rag_summarize_prompt_path配置项")
+        raise e
 
-    def load(self, name: str, **kwargs) -> str:
-        '''
-        加载提示词模板并替换变量
-        Args:
-            name: 提示词文件名（如 "rag_system"、"agent.txt"）
-            **kwargs: 模板变量，用 {key} 占位符替换
-        Returns:
-            替换变量后的提示词字符串
-        '''
-        file_path = self._resolve_path(name)
-        content = self._read_file(file_path)
-        if kwargs:
-            content = self._format(content, **kwargs)
-        return content
+    try:
+        return open(rag_prompt_path, "r", encoding="utf-8").read()
+    except Exception as e:
+        logger.error(f"[load_rag_prompts] 解析RAG提示词出错，{str(e)}")
+        raise e
 
-    def load_template(self, name: str) -> str:
-        '''
-        加载提示词原始模板（不做变量替换）
-        Args:
-            name: 提示词文件名
-        Returns:
-            原始模板字符串
-        '''
-        file_path = self._resolve_path(name)
-        return self._read_file(file_path)
+def load_report_prompts():
+    try:
+        report_prompt_path = get_abs_path(prompts_config["report_prompt_path"])
+    except KeyError as e:
+        logger.error(f"[load_report_prompts] 在yaml配置项中没有report_prompt_path配置项")
+        raise e
 
-    def load_json_prompts(self, name: str) -> dict:
-        '''
-        从 JSON 文件加载多个提示词（按 key 组织）
-        Args:
-            name: JSON 文件名
-        Returns:
-            包含多个提示词的字典
-        '''
-        file_path = self._resolve_path(name)
-        with open(file_path, 'r', encoding='utf-8') as f:
-            return json.load(f)
+    try:
+        return open(report_prompt_path, "r", encoding="utf-8").read()
+    except Exception as e:
+        logger.error(f"[load_report_prompts] 解析报告提示词出错，{str(e)}")
+        raise e
 
-    def list_prompts(self) -> list:
-        '''
-        列出提示词目录下所有可用文件
-        Returns:
-            文件名列表
-        '''
-        if not os.path.isdir(self.prompt_dir):
-            return []
-        return sorted(os.listdir(self.prompt_dir))
-
-    # ==================== 私有方法 ====================
-
-    def _resolve_path(self, name: str) -> str:
-        '''解析文件名到完整路径，自动尝试常见扩展名'''
-        # 如果已经是完整路径且存在，直接返回
-        if os.path.isfile(name):
-            return name
-
-        # 在 prompt_dir 下查找
-        candidates = [
-            os.path.join(self.prompt_dir, name),
-            os.path.join(self.prompt_dir, name + '.txt'),
-            os.path.join(self.prompt_dir, name + '.json'),
-            os.path.join(self.prompt_dir, name + '.yaml'),
-            os.path.join(self.prompt_dir, name + '.yml'),
-        ]
-
-        for path in candidates:
-            if os.path.isfile(path):
-                return path
-
-        raise FileNotFoundError(f"提示词文件未找到: {name}，已搜索目录: {self.prompt_dir}")
-
-    @staticmethod
-    def _read_file(file_path: str) -> str:
-        '''读取文本文件内容'''
-        with open(file_path, 'r', encoding='utf-8') as f:
-            return f.read().strip()
-
-    @staticmethod
-    def _format(template: str, **kwargs) -> str:
-        '''
-        安全地替换模板变量
-        使用 str.format_map + defaultdict，未匹配的变量保留原始占位符
-        '''
-        from collections import defaultdict
-
-        class SafeDict(defaultdict):
-            def __missing__(self, key):
-                return '{' + key + '}'
-
-        return template.format_map(SafeDict(kwargs))
+if __name__ == "__main__":
+    print(load_system_prompts())
+    print(load_rag_prompts())
+    print(load_report_prompts())
