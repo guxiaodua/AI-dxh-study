@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag_dxh"
+version = "0.1.0"
+
+[tool.setuptools.packages.find]
+where = ["."]
+# 不写 include 就会自动扫描当前目录下所有带 __init__.py 的包
+# 如果有不想打包进去的目录，可以用 exclude
+# exclude = ["tests", "xxx"]
+# pip install -e .

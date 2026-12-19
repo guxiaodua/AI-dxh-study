@@ -1,2 +1,8 @@
-chat_model_name: qwen4-max
-embedding_model_name: text-embedding-v4
+dashscope_api_key: "sk-ws-H.EHEPXHH.D9pg.MEUCIElaiBtGHrVvLuKCZTJ0_ObtfXoXCRbDcz3YHTKGoSKsAiEAuPnMZxptHxFlIwr2Ex9SABeohMXChzGSW1O5w03pTw4"
+dashscope_base_url: "https://dashscope.aliyuncs.com/api/v1"
+chat_model_name: "glm-5.4"
+embedding_model_name: "text-embedding-v4"
+
+## MaaS = Model as a Service，模型即服务
+maas_api_key: "sk-ws-H.EHEPXHH.D9pg.MEUCIElaiBtGHrVvLuKCZTJ0_ObtfXoXCRbDcz3YHTKGoSKsAiEAuPnMZxptHxFlIwr2Ex9SABeohMXChzGSW1O5w03pTw4"
+maas_base_url: "https://ws-d0ndnclzj3aanvm0.cn-beijing.maas.aliyuncs.com/compatible-mode/v1"
