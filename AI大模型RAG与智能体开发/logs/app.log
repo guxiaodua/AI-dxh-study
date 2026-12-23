@@ -208,3 +208,192 @@ ValueError: File path pdf is not a valid file or url
 2026-12-23 16:42:24 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'city': '杭州'}
 2026-12-23 16:42:24 | INFO     | middleware.py:23 | [tool monitor]工具get_weather调用成功
 2026-12-23 16:42:24 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有6条消息。
+2026-12-23 20:39:16 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有1条消息。
+2026-12-23 20:39:18 | INFO     | middleware.py:18 | [tool monitor]执行工具: rag_summarize
+2026-12-23 20:39:18 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'query': '下雨天故障处理方法'}
+2026-12-23 20:39:22 | INFO     | middleware.py:23 | [tool monitor]工具rag_summarize调用成功
+2026-12-23 20:39:22 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有3条消息。
+2026-12-23 20:39:54 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有1条消息。
+2026-12-23 20:39:56 | INFO     | middleware.py:18 | [tool monitor]执行工具: rag_summarize
+2026-12-23 20:39:56 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'query': '机器人没有启动 无法启动 怎么办 处理方法'}
+2026-12-23 20:40:00 | INFO     | middleware.py:23 | [tool monitor]工具rag_summarize调用成功
+2026-12-23 20:40:00 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有3条消息。
+2026-12-23 20:40:35 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有1条消息。
+2026-12-23 20:40:37 | INFO     | middleware.py:18 | [tool monitor]执行工具: rag_summarize
+2026-12-23 20:40:37 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'query': '故障排查方法与步骤'}
+2026-12-23 20:40:42 | INFO     | middleware.py:23 | [tool monitor]工具rag_summarize调用成功
+2026-12-23 20:40:42 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有3条消息。
+2026-12-23 20:47:19 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有1条消息。
+2026-12-23 20:47:19 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有1条消息。
+2026-12-23 20:47:21 | INFO     | middleware.py:18 | [tool monitor]执行工具: rag_summarize
+2026-12-23 20:47:21 | INFO     | middleware.py:18 | [tool monitor]执行工具: rag_summarize
+2026-12-23 20:47:21 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'query': '故障处理流程 故障排查方法'}
+2026-12-23 20:47:21 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'query': '故障处理流程 故障排查方法'}
+2026-12-23 20:47:25 | INFO     | middleware.py:23 | [tool monitor]工具rag_summarize调用成功
+2026-12-23 20:47:25 | INFO     | middleware.py:23 | [tool monitor]工具rag_summarize调用成功
+2026-12-23 20:47:25 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有3条消息。
+2026-12-23 20:47:25 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有3条消息。
+2026-12-23 20:54:22 | INFO     | vector_store.py:67 | 待扫描文件列表：['C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人基础介绍.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人故障排查.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人维护保养.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人选购指南.pdf', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\测试文文件.txt']
+2026-12-23 20:54:22 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人基础介绍.txt内容已经存在知识库内，跳过
+2026-12-23 20:54:22 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人故障排查.txt内容已经存在知识库内，跳过
+2026-12-23 20:54:22 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人维护保养.txt内容已经存在知识库内，跳过
+2026-12-23 20:54:22 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人选购指南.pdf内容已经存在知识库内，跳过
+2026-12-23 20:54:22 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\测试文文件.txt内容已经存在知识库内，跳过
+2026-12-23 20:54:22 | INFO     | vector_store.py:94 | ✅ 入库结束，向量库总数量：0
+2026-12-23 20:56:39 | INFO     | vector_store.py:67 | 待扫描文件列表：['C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人基础介绍.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人故障排查.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人维护保养.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人选购指南.pdf', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\测试文文件.txt']
+2026-12-23 20:56:39 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人基础介绍.txt内容加载成功
+2026-12-23 20:56:39 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人故障排查.txt内容加载成功
+2026-12-23 20:56:39 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人维护保养.txt内容加载成功
+2026-12-23 20:56:40 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人选购指南.pdf内容加载成功
+2026-12-23 20:56:40 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\测试文文件.txt内容加载成功
+2026-12-23 20:56:40 | INFO     | vector_store.py:94 | ✅ 入库结束，向量库总数量：8
+2026-12-23 20:57:56 | INFO     | vector_store.py:67 | 待扫描文件列表：['C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人基础介绍.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人故障排查.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人维护保养.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人选购指南.pdf', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\测试文文件.txt']
+2026-12-23 20:57:57 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人基础介绍.txt内容加载成功
+2026-12-23 20:57:57 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人故障排查.txt内容加载成功
+2026-12-23 20:57:57 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人维护保养.txt内容加载成功
+2026-12-23 20:57:57 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人选购指南.pdf内容加载成功
+2026-12-23 20:57:58 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\测试文文件.txt内容加载成功
+2026-12-23 20:57:58 | INFO     | vector_store.py:94 | ✅ 入库结束，向量库总数量：16
+2026-12-23 20:59:38 | INFO     | vector_store.py:67 | 待扫描文件列表：['C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人基础介绍.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人故障排查.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人维护保养.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人选购指南.pdf', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\测试文文件.txt']
+2026-12-23 20:59:38 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人基础介绍.txt内容已经存在知识库内，跳过
+2026-12-23 20:59:38 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人故障排查.txt内容已经存在知识库内，跳过
+2026-12-23 20:59:38 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人维护保养.txt内容已经存在知识库内，跳过
+2026-12-23 20:59:38 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人选购指南.pdf内容已经存在知识库内，跳过
+2026-12-23 20:59:38 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\测试文文件.txt内容已经存在知识库内，跳过
+2026-12-23 20:59:38 | INFO     | vector_store.py:94 | ✅ 入库结束，向量库总数量：16
+2026-12-23 21:00:20 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有1条消息。
+2026-12-23 21:00:23 | INFO     | middleware.py:18 | [tool monitor]执行工具: rag_summarize
+2026-12-23 21:00:23 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'query': '故障怎么解决 故障处理流程'}
+2026-12-23 21:00:27 | INFO     | middleware.py:23 | [tool monitor]工具rag_summarize调用成功
+2026-12-23 21:00:27 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有3条消息。
+2026-12-23 21:01:41 | INFO     | vector_store.py:67 | 待扫描文件列表：['C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人基础介绍.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人故障排查.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人维护保养.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人选购指南.pdf', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\测试文文件.txt']
+2026-12-23 21:01:41 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人基础介绍.txt内容已经存在知识库内，跳过
+2026-12-23 21:01:41 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人故障排查.txt内容已经存在知识库内，跳过
+2026-12-23 21:01:41 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人维护保养.txt内容已经存在知识库内，跳过
+2026-12-23 21:01:41 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人选购指南.pdf内容已经存在知识库内，跳过
+2026-12-23 21:01:41 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\测试文文件.txt内容已经存在知识库内，跳过
+2026-12-23 21:01:41 | INFO     | vector_store.py:94 | ✅ 入库结束，向量库总数量：0
+2026-12-23 21:11:44 | INFO     | vector_store.py:67 | 待扫描文件列表：['C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人基础介绍.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人故障排查.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人维护保养.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人选购指南.pdf', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\测试文文件.txt']
+2026-12-23 21:11:44 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人基础介绍.txt内容已经存在知识库内，跳过
+2026-12-23 21:11:44 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人故障排查.txt内容已经存在知识库内，跳过
+2026-12-23 21:11:44 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人维护保养.txt内容已经存在知识库内，跳过
+2026-12-23 21:11:44 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人选购指南.pdf内容已经存在知识库内，跳过
+2026-12-23 21:11:44 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\测试文文件.txt内容已经存在知识库内，跳过
+2026-12-23 21:11:44 | INFO     | vector_store.py:94 | ✅ 入库结束，向量库总数量：16
+2026-12-23 21:15:09 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有1条消息。
+2026-12-23 21:15:13 | INFO     | middleware.py:18 | [tool monitor]执行工具: get_user_location
+2026-12-23 21:15:13 | INFO     | middleware.py:19 | [tool monitor]传入参数: {}
+2026-12-23 21:15:13 | INFO     | middleware.py:18 | [tool monitor]执行工具: rag_summarize
+2026-12-23 21:15:13 | INFO     | middleware.py:23 | [tool monitor]工具get_user_location调用成功
+2026-12-23 21:15:13 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'query': '天气对机器人维护的影响，如何维护机器人'}
+2026-12-23 21:15:22 | INFO     | middleware.py:23 | [tool monitor]工具rag_summarize调用成功
+2026-12-23 21:15:22 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有4条消息。
+2026-12-23 21:15:23 | INFO     | middleware.py:18 | [tool monitor]执行工具: get_weather
+2026-12-23 21:15:23 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'city': '深圳'}
+2026-12-23 21:15:23 | INFO     | middleware.py:23 | [tool monitor]工具get_weather调用成功
+2026-12-23 21:15:23 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有6条消息。
+2026-12-23 21:17:22 | INFO     | vector_store.py:67 | 待扫描文件列表：['C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人基础介绍.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人故障排查.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人维护保养.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人选购指南.pdf', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\测试文文件.txt']
+2026-12-23 21:17:22 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人基础介绍.txt内容已经存在知识库内，跳过
+2026-12-23 21:17:22 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人故障排查.txt内容已经存在知识库内，跳过
+2026-12-23 21:17:23 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人维护保养.txt内容加载成功
+2026-12-23 21:17:23 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人选购指南.pdf内容已经存在知识库内，跳过
+2026-12-23 21:17:23 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\测试文文件.txt内容已经存在知识库内，跳过
+2026-12-23 21:17:23 | INFO     | vector_store.py:94 | ✅ 入库结束，向量库总数量：18
+2026-12-23 21:19:38 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有1条消息。
+2026-12-23 21:19:42 | INFO     | middleware.py:18 | [tool monitor]执行工具: get_user_location
+2026-12-23 21:19:42 | INFO     | middleware.py:19 | [tool monitor]传入参数: {}
+2026-12-23 21:19:42 | INFO     | middleware.py:23 | [tool monitor]工具get_user_location调用成功
+2026-12-23 21:19:42 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有3条消息。
+2026-12-23 21:19:43 | INFO     | middleware.py:18 | [tool monitor]执行工具: get_weather
+2026-12-23 21:19:43 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'city': '深圳'}
+2026-12-23 21:19:43 | INFO     | middleware.py:18 | [tool monitor]执行工具: rag_summarize
+2026-12-23 21:19:43 | INFO     | middleware.py:23 | [tool monitor]工具get_weather调用成功
+2026-12-23 21:19:43 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'query': '机器人维护保养流程和注意事项'}
+2026-12-23 21:19:50 | INFO     | middleware.py:23 | [tool monitor]工具rag_summarize调用成功
+2026-12-23 21:19:50 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有6条消息。
+2026-12-23 21:23:56 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有1条消息。
+2026-12-23 21:23:59 | INFO     | middleware.py:18 | [tool monitor]执行工具: rag_summarize
+2026-12-23 21:23:59 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'query': '下雨天 机器人 防水 防护 处理 注意事项'}
+2026-12-23 21:23:59 | INFO     | middleware.py:18 | [tool monitor]执行工具: get_user_location
+2026-12-23 21:23:59 | INFO     | middleware.py:19 | [tool monitor]传入参数: {}
+2026-12-23 21:23:59 | INFO     | middleware.py:23 | [tool monitor]工具get_user_location调用成功
+2026-12-23 21:24:04 | INFO     | middleware.py:23 | [tool monitor]工具rag_summarize调用成功
+2026-12-23 21:24:04 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有4条消息。
+2026-12-23 21:24:06 | INFO     | middleware.py:18 | [tool monitor]执行工具: rag_summarize
+2026-12-23 21:24:06 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'query': '机器人 保养 维护 安全 作业 规范'}
+2026-12-23 21:24:06 | INFO     | middleware.py:18 | [tool monitor]执行工具: get_weather
+2026-12-23 21:24:06 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'city': '杭州'}
+2026-12-23 21:24:06 | INFO     | middleware.py:23 | [tool monitor]工具get_weather调用成功
+2026-12-23 21:24:10 | INFO     | middleware.py:23 | [tool monitor]工具rag_summarize调用成功
+2026-12-23 21:24:10 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有7条消息。
+2026-12-23 21:27:10 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有1条消息。
+2026-12-23 21:27:10 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有1条消息。
+2026-12-23 21:27:12 | INFO     | middleware.py:18 | [tool monitor]执行工具: rag_summarize
+2026-12-23 21:27:12 | INFO     | middleware.py:18 | [tool monitor]执行工具: rag_summarize
+2026-12-23 21:27:12 | INFO     | middleware.py:18 | [tool monitor]执行工具: get_user_location
+2026-12-23 21:27:12 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'query': '下雨天 机器人 防水 处理 注意事项'}
+2026-12-23 21:27:12 | INFO     | middleware.py:18 | [tool monitor]执行工具: get_user_location
+2026-12-23 21:27:12 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'query': '下雨天 机器人 防水 处理 注意事项'}
+2026-12-23 21:27:12 | INFO     | middleware.py:19 | [tool monitor]传入参数: {}
+2026-12-23 21:27:12 | INFO     | middleware.py:19 | [tool monitor]传入参数: {}
+2026-12-23 21:27:12 | INFO     | middleware.py:23 | [tool monitor]工具get_user_location调用成功
+2026-12-23 21:27:12 | INFO     | middleware.py:23 | [tool monitor]工具get_user_location调用成功
+2026-12-23 21:27:16 | INFO     | middleware.py:23 | [tool monitor]工具rag_summarize调用成功
+2026-12-23 21:27:16 | INFO     | middleware.py:23 | [tool monitor]工具rag_summarize调用成功
+2026-12-23 21:27:16 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有4条消息。
+2026-12-23 21:27:16 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有4条消息。
+2026-12-23 21:27:18 | INFO     | middleware.py:18 | [tool monitor]执行工具: get_weather
+2026-12-23 21:27:18 | INFO     | middleware.py:18 | [tool monitor]执行工具: get_weather
+2026-12-23 21:27:18 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'city': '深圳'}
+2026-12-23 21:27:18 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'city': '深圳'}
+2026-12-23 21:27:18 | INFO     | middleware.py:23 | [tool monitor]工具get_weather调用成功
+2026-12-23 21:27:18 | INFO     | middleware.py:23 | [tool monitor]工具get_weather调用成功
+2026-12-23 21:27:18 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有6条消息。
+2026-12-23 21:27:18 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有6条消息。
+2026-12-23 21:55:39 | INFO     | vector_store.py:67 | 待扫描文件列表：['C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人基础介绍.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人故障排查.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人维护保养.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人选购指南.pdf', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\测试文文件.txt']
+2026-12-23 21:55:39 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人基础介绍.txt内容已经存在知识库内，跳过
+2026-12-23 21:55:39 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人故障排查.txt内容已经存在知识库内，跳过
+2026-12-23 21:55:39 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人维护保养.txt内容已经存在知识库内，跳过
+2026-12-23 21:55:39 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人选购指南.pdf内容已经存在知识库内，跳过
+2026-12-23 21:55:39 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\测试文文件.txt内容已经存在知识库内，跳过
+2026-12-23 21:55:39 | INFO     | vector_store.py:94 | ✅ 入库结束，向量库总数量：0
+2026-12-23 21:56:19 | INFO     | vector_store.py:67 | 待扫描文件列表：['C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人基础介绍.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人故障排查.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人维护保养.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人选购指南.pdf', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\测试文文件.txt']
+2026-12-23 21:56:20 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人基础介绍.txt内容加载成功
+2026-12-23 21:56:20 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人故障排查.txt内容加载成功
+2026-12-23 21:56:20 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人维护保养.txt内容加载成功
+2026-12-23 21:56:21 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人选购指南.pdf内容加载成功
+2026-12-23 21:56:21 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\测试文文件.txt内容加载成功
+2026-12-23 21:56:21 | INFO     | vector_store.py:94 | ✅ 入库结束，向量库总数量：8
+2026-12-23 21:58:23 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有1条消息。
+2026-12-23 21:58:25 | INFO     | middleware.py:18 | [tool monitor]执行工具: rag_summarize
+2026-12-23 21:58:25 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'query': '下雨天如何处理机器人 雨天机器人防护保养注意事项'}
+2026-12-23 21:58:31 | INFO     | middleware.py:23 | [tool monitor]工具rag_summarize调用成功
+2026-12-23 21:58:31 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有3条消息。
+2026-12-23 22:06:26 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有1条消息。
+2026-12-23 22:06:29 | INFO     | middleware.py:18 | [tool monitor]执行工具: rag_summarize
+2026-12-23 22:06:29 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'query': '下雨天 机器人 防水 处理 注意事项'}
+2026-12-23 22:06:34 | INFO     | middleware.py:23 | [tool monitor]工具rag_summarize调用成功
+2026-12-23 22:06:34 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有3条消息。
+2026-12-23 22:06:52 | INFO     | vector_store.py:67 | 待扫描文件列表：['C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人基础介绍.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人故障排查.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人维护保养.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人选购指南.pdf', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\测试文文件.txt']
+2026-12-23 22:06:52 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人基础介绍.txt内容已经存在知识库内，跳过
+2026-12-23 22:06:52 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人故障排查.txt内容已经存在知识库内，跳过
+2026-12-23 22:06:52 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人维护保养.txt内容已经存在知识库内，跳过
+2026-12-23 22:06:52 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人选购指南.pdf内容已经存在知识库内，跳过
+2026-12-23 22:06:52 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\测试文文件.txt内容已经存在知识库内，跳过
+2026-12-23 22:06:52 | INFO     | vector_store.py:94 | ✅ 入库结束，向量库总数量：0
+2026-12-23 22:07:06 | INFO     | vector_store.py:67 | 待扫描文件列表：['C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人基础介绍.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人故障排查.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人维护保养.txt', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\扫地机器人选购指南.pdf', 'C:\\Users\\Administrator\\Desktop\\study\\projects\\AI-dxh-study\\AI大模型RAG与智能体开发\\data\\测试文文件.txt']
+2026-12-23 22:07:06 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人基础介绍.txt内容加载成功
+2026-12-23 22:07:07 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人故障排查.txt内容加载成功
+2026-12-23 22:07:07 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人维护保养.txt内容加载成功
+2026-12-23 22:07:07 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人选购指南.pdf内容加载成功
+2026-12-23 22:07:07 | INFO     | vector_store.py:88 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\测试文文件.txt内容加载成功
+2026-12-23 22:07:07 | INFO     | vector_store.py:94 | ✅ 入库结束，向量库总数量：8
+2026-12-23 22:07:23 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有1条消息。
+2026-12-23 22:07:25 | INFO     | middleware.py:18 | [tool monitor]执行工具: rag_summarize
+2026-12-23 22:07:25 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'query': '下雨天 机器人 防水 防雨 处理措施'}
+2026-12-23 22:07:25 | ERROR    | middleware.py:30 | 工具rag_summarize调用失败，原因：Error executing plan: Internal error: Error creating hnsw segment reader: Nothing found on disk
+2026-12-23 22:07:45 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有1条消息。
+2026-12-23 22:07:47 | INFO     | middleware.py:18 | [tool monitor]执行工具: rag_summarize
+2026-12-23 22:07:47 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'query': '下雨天 机器人 防水 处理 注意事项'}
+2026-12-23 22:07:52 | INFO     | middleware.py:23 | [tool monitor]工具rag_summarize调用成功
+2026-12-23 22:07:52 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有3条消息。
