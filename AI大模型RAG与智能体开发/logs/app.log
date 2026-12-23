@@ -181,3 +181,30 @@ ValueError: File path pdf is not a valid file or url
 2026-12-19 14:46:22 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\扫地机器人选购指南.pdf内容已经存在知识库内，跳过
 2026-12-19 14:46:22 | INFO     | vector_store.py:72 | [加载知识库]C:\Users\Administrator\Desktop\study\projects\AI-dxh-study\AI大模型RAG与智能体开发\data\测试文文件.txt内容已经存在知识库内，跳过
 2026-12-19 14:46:22 | INFO     | vector_store.py:94 | ✅ 入库结束，向量库总数量：8
+2026-12-23 16:39:22 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有1条消息。
+2026-12-23 16:39:25 | INFO     | middleware.py:18 | [tool monitor]执行工具: get_user_id
+2026-12-23 16:39:25 | INFO     | middleware.py:19 | [tool monitor]传入参数: {}
+2026-12-23 16:39:25 | INFO     | middleware.py:18 | [tool monitor]执行工具: fill_context_for_report
+2026-12-23 16:39:25 | INFO     | middleware.py:23 | [tool monitor]工具get_user_id调用成功
+2026-12-23 16:39:25 | INFO     | middleware.py:19 | [tool monitor]传入参数: {}
+2026-12-23 16:39:25 | INFO     | middleware.py:18 | [tool monitor]执行工具: get_current_month
+2026-12-23 16:39:25 | INFO     | middleware.py:23 | [tool monitor]工具fill_context_for_report调用成功
+2026-12-23 16:39:25 | INFO     | middleware.py:19 | [tool monitor]传入参数: {}
+2026-12-23 16:39:25 | INFO     | middleware.py:23 | [tool monitor]工具get_current_month调用成功
+2026-12-23 16:39:25 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有5条消息。
+2026-12-23 16:39:26 | INFO     | middleware.py:18 | [tool monitor]执行工具: fetch_external_data
+2026-12-23 16:39:26 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'user_id': '1008', 'month': '2025-01'}
+2026-12-23 16:39:26 | INFO     | middleware.py:23 | [tool monitor]工具fetch_external_data调用成功
+2026-12-23 16:39:26 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有7条消息。
+2026-12-23 16:42:06 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有1条消息。
+2026-12-23 16:42:11 | INFO     | middleware.py:18 | [tool monitor]执行工具: get_user_location
+2026-12-23 16:42:11 | INFO     | middleware.py:18 | [tool monitor]执行工具: rag_summarize
+2026-12-23 16:42:11 | INFO     | middleware.py:19 | [tool monitor]传入参数: {}
+2026-12-23 16:42:11 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'query': '机器人维护保养方法'}
+2026-12-23 16:42:11 | INFO     | middleware.py:23 | [tool monitor]工具get_user_location调用成功
+2026-12-23 16:42:21 | INFO     | middleware.py:23 | [tool monitor]工具rag_summarize调用成功
+2026-12-23 16:42:21 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有4条消息。
+2026-12-23 16:42:24 | INFO     | middleware.py:18 | [tool monitor]执行工具: get_weather
+2026-12-23 16:42:24 | INFO     | middleware.py:19 | [tool monitor]传入参数: {'city': '杭州'}
+2026-12-23 16:42:24 | INFO     | middleware.py:23 | [tool monitor]工具get_weather调用成功
+2026-12-23 16:42:24 | INFO     | middleware.py:40 | [log_before_model]即将调用模型，带有6条消息。
